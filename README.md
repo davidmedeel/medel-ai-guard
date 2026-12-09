@@ -60,4 +60,4 @@ node --test tests/smoke.test.mjs
 
 ## 📄 License
 
-MIT © [David Medel](https://davidmedel.es)
+MIT License — Built by [David Medel](https://davidmedel.es) ([Medel Platforms](https://medel.es)).
