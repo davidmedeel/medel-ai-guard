@@ -1,0 +1,35 @@
+{
+  "name": "@medel/ai-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline Prompt Injection detector & PII/API-key redactor for LLM applications, AI agents, and SaaS platforms.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/smoke.test.mjs"
+  },
+  "keywords": [
+    "ai-security",
+    "prompt-injection",
+    "llm-firewall",
+    "pii-redaction",
+    "cybersecurity",
+    "openai",
+    "anthropic",
+    "ai-agents",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "author": "David Medel <hey@davidmedel.es> (https://davidmedel.es)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/davidmedeel/medel-ai-guard.git"
+  }
+}
