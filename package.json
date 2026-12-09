@@ -28,6 +28,16 @@
   ],
   "author": "David Medel <hey@davidmedel.es> (https://davidmedel.es)",
   "license": "MIT",
+  "homepage": "https://github.com/davidmedeel/medel-ai-guard#readme",
+  "bugs": {
+    "url": "https://github.com/davidmedeel/medel-ai-guard/issues"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "llms.txt"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/davidmedeel/medel-ai-guard.git"
