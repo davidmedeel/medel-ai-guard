@@ -1,5 +1,5 @@
 {
-  "name": "@medel/ai-guard",
+  "name": "medel-ai-guard",
   "version": "1.0.0",
   "description": "Zero-dependency offline Prompt Injection detector & PII/API-key redactor for LLM applications, AI agents, and SaaS platforms.",
   "type": "module",

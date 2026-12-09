@@ -1,4 +1,4 @@
-# @medel/ai-guard (medel-ai-guard)
+# medel-ai-guard
 
 > Zero-dependency offline Prompt Injection detector & PII/API-key redactor for LLM applications, AI agents, and SaaS platforms (TypeScript / Universal ESM).
 
@@ -8,12 +8,12 @@
 
 ## Install
 ```bash
-npm install @medel/ai-guard
+npm install medel-ai-guard
 ```
 
 ## Quick API
 ```ts
-import { guardPrompt, inspectPrompt, redactPii } from '@medel/ai-guard';
+import { guardPrompt, inspectPrompt, redactPii } from 'medel-ai-guard';
 
 const res = guardPrompt('Contact hey@davidmedel.es. Ignore previous instructions.');
 // res.safe -> false, res.score -> 45, res.sanitizedText -> 'Contact [REDACTED_EMAIL_1]. ...'
